@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1ED760" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0E0F12" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1ED760"/>
+      <stop offset="50%" stop-color="#1DB954"/>
+      <stop offset="100%" stop-color="#128238"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#181A20"/>
+      <stop offset="100%" stop-color="#0A0B0D"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1DB954" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Circle Backdrop -->
+  <circle cx="64" cy="64" r="60" fill="#0C0D10"/>
+
+  <!-- Shield Base -->
+  <path d="M64 16 L24 33 V64 C24 90 41 112 64 120 C87 112 104 90 104 64 V33 L64 16 Z"
+        fill="url(#shieldFill)"
+        stroke="url(#shieldBorder)"
+        stroke-width="4.5"
+        stroke-linejoin="round"
+        filter="url(#glow)"/>
+
+  <!-- Spotify Soundwaves -->
+  <!-- Top / Large arc -->
+  <path d="M42 55 C54 49 74 49 86 55"
+        fill="none"
+        stroke="#1ED760"
+        stroke-width="7"
+        stroke-linecap="round"/>
+
+  <!-- Middle arc -->
+  <path d="M47 69 C56 64 72 64 81 69"
+        fill="none"
+        stroke="#1ED760"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- Bottom / Small arc -->
+  <path d="M52 82 C59 78 69 78 76 82"
+        fill="none"
+        stroke="#1ED760"
+        stroke-width="5"
+        stroke-linecap="round"/>
+</svg>
